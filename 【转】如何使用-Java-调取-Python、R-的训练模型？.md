@@ -17,7 +17,7 @@ PMML 能做什么
 
 来看一张关于 PMML 用途的图片：
 
-
+![](https://img-blog.csdn.net/20180813090710778?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM2NDIxODI2/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
 
 这张图的信息来一一说明下：
 
